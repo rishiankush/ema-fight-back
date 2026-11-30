@@ -7,6 +7,7 @@ import { useT } from "@/i18n/LanguageProvider";
 import { OPEN_CHAT_EVENT } from "@/lib/chat";
 import { phoneHref, site, whatsappHref } from "@/content/site";
 import { trackEvent, trackLink } from "@/lib/analytics";
+import { isIndianMobile } from "@/lib/spam";
 
 type ChatMessage = { id: number; from: "bot" | "user"; text: string };
 
@@ -23,6 +24,7 @@ export function SafetyChatbot({ initiallyOpen = false }: { initiallyOpen?: boole
   );
   const [draft, setDraft] = useState("");
   const [status, setStatus] = useState<"form" | "confirm" | "sending" | "done" | "error">("form");
+  const [formStartedAt] = useState(() => String(Date.now()));
   const listRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
@@ -105,7 +107,7 @@ export function SafetyChatbot({ initiallyOpen = false }: { initiallyOpen?: boole
     if (!field) return;
     const value = draft.trim();
     if (!value) return;
-    if (field.required && field.type === "tel" && !/^[0-9+\-\s]{8,16}$/.test(value)) {
+    if (field.required && field.type === "tel" && !isIndianMobile(value)) {
       push("bot", t("chat.error"));
       return;
     }
@@ -118,6 +120,7 @@ export function SafetyChatbot({ initiallyOpen = false }: { initiallyOpen?: boole
     const data = new FormData();
     Object.entries(answers).forEach(([key, value]) => data.set(key, value));
     data.set("source", "chatbot");
+    data.set("formStartedAt", formStartedAt);
     const result = await createEnquiry(path.kind, data);
     if (!result.ok) {
       setStatus("error");

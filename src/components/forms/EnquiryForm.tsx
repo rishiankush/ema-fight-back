@@ -6,6 +6,7 @@ import type { EnquiryKind } from "@/lib/enquiries";
 import { trackEvent } from "@/lib/analytics";
 import { useCopy } from "@/i18n/copy";
 import { useT } from "@/i18n/LanguageProvider";
+import { isIndianMobile } from "@/lib/spam";
 
 type FieldOption = { value: string; labelKey: string };
 
@@ -51,6 +52,7 @@ export function EnquiryForm({
   const [status, setStatus] = useState<"idle" | "success">("idle");
   const [error, setError] = useState<string | null>(null);
   const [pending, setPending] = useState(false);
+  const [formStartedAt] = useState(() => String(Date.now()));
 
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -59,9 +61,15 @@ export function EnquiryForm({
       form.reportValidity();
       return;
     }
+    const data = new FormData(form);
+    const phone = String(data.get("phone") ?? "");
+    if (phone && !isIndianMobile(phone)) {
+      setError("Please enter a valid 10-digit Indian mobile / WhatsApp number.");
+      return;
+    }
     setPending(true);
     setError(null);
-    const result = await createEnquiry(kind, new FormData(form));
+    const result = await createEnquiry(kind, data);
     setPending(false);
     if (!result.ok) {
       setError(result.error);
@@ -82,7 +90,7 @@ export function EnquiryForm({
   }
 
   return (
-    <form id={id} onSubmit={onSubmit} className="border border-line bg-paper p-6 sm:p-8" noValidate>
+    <form id={id} onSubmit={onSubmit} className="relative border border-line bg-paper p-6 sm:p-8" noValidate>
       <h3 className="font-display text-2xl uppercase">{title}</h3>
       <p className="mt-2 text-sm leading-6 text-muted">{intro}</p>
       {hidden
@@ -90,6 +98,14 @@ export function EnquiryForm({
             <input key={name} type="hidden" name={name} value={value} />
           ))
         : null}
+      <input type="hidden" name="formStartedAt" value={formStartedAt} />
+      {/* Honeypot — leave empty. Bots that fill it are dropped server-side. */}
+      <div className="absolute -left-[9999px] h-0 w-0 overflow-hidden opacity-0" aria-hidden="true">
+        <label>
+          Website
+          <input type="text" name="website" tabIndex={-1} autoComplete="off" />
+        </label>
+      </div>
       <div className="mt-6 grid gap-4">
         {fields.map((field) => {
           const preset = defaults?.[field.name] ?? field.defaultValue;

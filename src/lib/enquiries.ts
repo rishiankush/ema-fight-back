@@ -1,6 +1,14 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { sendEnquiryEmail } from "@/lib/mail";
+import {
+  digitsOnly,
+  isHoneypotFilled,
+  isIndianMobile,
+  isSubmittedTooFast,
+  isValidEmail,
+  looksLikeGibberish,
+} from "@/lib/spam";
 
 export type EnquiryKind = "personal" | "organisation" | "instructor" | "workshop" | "contact" | "centre";
 
@@ -24,37 +32,53 @@ function required(formData: FormData, key: string) {
   return String(formData.get(key) ?? "").trim();
 }
 
-function isPhone(value: string) {
-  return /^[0-9+\-\s]{8,16}$/.test(value);
+/** Pretend success so bots do not retry. Never emails the team. */
+function dropSpam(reason: string): EnquiryResult {
+  console.warn(`[enquiry spam dropped] ${reason}`);
+  return { ok: true };
 }
 
 export async function submitEnquiry(
   kind: EnquiryKind,
   formData: FormData,
 ): Promise<EnquiryResult> {
+  if (isHoneypotFilled(formData) || isSubmittedTooFast(formData)) {
+    return dropSpam("honeypot or too-fast submit");
+  }
+
   const name = required(formData, "name");
   const phone = required(formData, "phone");
+  const email = required(formData, "email");
+  const city = required(formData, "city");
+  const experienceNote = required(formData, "experienceNote");
+  const message = required(formData, "message");
 
   if (name.length < 2) {
     return { ok: false, error: "Please enter your full name." };
   }
-  if (!isPhone(phone)) {
-    return { ok: false, error: "Please enter a valid mobile / WhatsApp number." };
+  if (looksLikeGibberish(name) || looksLikeGibberish(city) || looksLikeGibberish(experienceNote) || looksLikeGibberish(message)) {
+    return dropSpam(`gibberish fields kind=${kind}`);
+  }
+  if (!isIndianMobile(phone)) {
+    return { ok: false, error: "Please enter a valid 10-digit Indian mobile / WhatsApp number." };
+  }
+  if (!isValidEmail(email)) {
+    return { ok: false, error: "Please enter a valid email address." };
   }
 
   const payload: Record<string, string> = {
     kind,
     name,
-    phone,
-    email: required(formData, "email"),
-    city: required(formData, "city"),
+    phone: digitsOnly(phone),
+    email,
+    city,
     submittedAt: new Date().toISOString(),
   };
 
   for (const [key, value] of formData.entries()) {
-    if (typeof value === "string" && !(key in payload)) {
-      payload[key] = value;
-    }
+    if (typeof value !== "string" || key in payload) continue;
+    if (key === "website" || key === "company_url" || key === "formStartedAt") continue;
+    payload[key] = value;
   }
 
   try {
