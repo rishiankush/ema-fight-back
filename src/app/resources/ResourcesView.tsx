@@ -1,10 +1,12 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { BulletList } from "@/components/ui/BulletList";
 import { CtaBanner } from "@/components/ui/CtaBanner";
 import { PageHero } from "@/components/ui/PageHero";
 import { Section } from "@/components/ui/Section";
+import { resourceArticles } from "@/content/resourcesPage";
 import { mailHref, phoneHref } from "@/content/site";
 import { T } from "@/i18n/LanguageProvider";
 import { useCopy } from "@/i18n/copy";
@@ -25,13 +27,37 @@ export function ResourcesView() {
 
       <Section title={resources.articlesTitle} intro={resources.articlesIntro}>
         <div className="grid gap-4 md:grid-cols-2">
-          {resources.articles.map((item) => (
-            <article key={item.title} className="border border-line bg-paper p-6">
-              <h2 className="font-display text-2xl uppercase">{item.title}</h2>
-              <p className="mt-3 text-sm font-semibold text-orange">{item.intro}</p>
-              <BulletList items={item.items} />
-            </article>
-          ))}
+          {resources.articles.map((item, index) => {
+            const href = item.href ?? resourceArticles[index]?.href;
+            return (
+              <article key={item.title} className="border border-line bg-paper p-6">
+                {href ? (
+                  <a href={href} target="_blank" rel="noopener noreferrer" className="mb-4 block overflow-hidden border border-line">
+                    <Image
+                      src={href}
+                      alt={item.title}
+                      width={900}
+                      height={1200}
+                      className="h-48 w-full object-cover object-top transition duration-300 hover:opacity-90"
+                    />
+                  </a>
+                ) : null}
+                <h2 className="font-display text-2xl uppercase">{item.title}</h2>
+                <p className="mt-3 text-sm font-semibold text-orange">{item.intro}</p>
+                <BulletList items={item.items} />
+                {href ? (
+                  <a
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-5 inline-flex text-sm font-semibold uppercase tracking-[0.14em] text-red underline underline-offset-4"
+                  >
+                    {resources.viewGuide ?? "View full guide"}
+                  </a>
+                ) : null}
+              </article>
+            );
+          })}
         </div>
       </Section>
 

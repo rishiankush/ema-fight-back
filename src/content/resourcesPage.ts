@@ -9,6 +9,7 @@ export const resourceArticles = [
       "Staying near safe adults",
       "Asking for help",
     ],
+    href: "/assets/resources/school-safety-skills.jpg",
   },
   {
     title: "Smart Safety Tips for Parents",
@@ -19,6 +20,7 @@ export const resourceArticles = [
       "Confidence-building conversations",
       "Daily routines that build safe habits",
     ],
+    href: "/assets/resources/smart-safety-tips-for-parents.jpg",
   },
   {
     title: "Bullying Prevention for Juniors (9–12 Years)",
@@ -29,6 +31,7 @@ export const resourceArticles = [
       "Walk away safely",
       "Report problems without fear",
     ],
+    href: "/assets/resources/bullying-prevention-juniors.jpg",
   },
   {
     title: "Teen Safety: Handling Peer Pressure & Travel Situations",
@@ -39,6 +42,7 @@ export const resourceArticles = [
       "Handling group pressure",
       "Staying calm under stress",
     ],
+    href: "/assets/resources/teen-safety-peer-pressure-travel.jpg",
   },
   {
     title: "Women’s Safety: Everyday Techniques That Work",
@@ -50,6 +54,7 @@ export const resourceArticles = [
       "How to respond to harassment",
       "Emergency self-defense basics",
     ],
+    href: "/assets/resources/womens-safety-everyday-techniques.jpg",
   },
   {
     title: "Senior Citizen Safety: Stay Safe Without Strength",
@@ -61,6 +66,7 @@ export const resourceArticles = [
       "Handling strangers politely",
       "Staying balanced & confident",
     ],
+    href: "/assets/resources/senior-citizen-safety.jpg",
   },
   {
     title: "Online Safety for Kids & Teens",
@@ -72,6 +78,7 @@ export const resourceArticles = [
       "Digital traps & scams",
       "Oversharing personal information",
     ],
+    href: "/assets/resources/online-safety-kids-teens.jpg",
   },
   {
     title: "Workplace Safety for Employees",
@@ -83,6 +90,7 @@ export const resourceArticles = [
       "Office & parking lot safety",
       "Travel safety for late shifts",
     ],
+    href: "/assets/resources/workplace-safety-employees.jpg",
   },
 ] as const;
 

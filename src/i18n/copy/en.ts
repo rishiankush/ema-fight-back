@@ -28,10 +28,12 @@ export const enCopy = {
     workshopTitle: "Need a Safety Workshop?",
     workshopBody: "If you want your school, company, community or family to learn practical skills:",
     callNow: "Call Now",
+    viewGuide: "View full guide",
     articles: resourceArticles.map((item) => ({
       title: item.title,
       intro: item.intro,
       items: [...item.items],
+      href: item.href,
     })),
     tips: quickSafetyTips.map((tip) => ({ title: tip.title, body: tip.body })),
   },
