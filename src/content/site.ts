@@ -6,10 +6,10 @@ export const site = {
   philosophy: "Safety is a Skill — Let's Build It Together.",
   founded: 1984,
   location: "Chandigarh, India",
-  phone: "9216444949",
-  phoneDisplay: "9216-444-949",
+  phone: "7888721512",
+  phoneDisplay: "7888-721-512",
   email: "bs.handa@gmail.com",
-  whatsapp: "919216444949",
+  whatsapp: "917888721512",
   founder: {
     name: "Master B. S. Handa",
     role: "Founder / Chief Instructor",
@@ -49,6 +49,7 @@ export const nav = {
       labelKey: "nav.resources",
       children: [
         { href: "/resources", labelKey: "nav.library" },
+        { href: "/safety-quiz", labelKey: "nav.safetyQuiz" },
         { href: "/blog", labelKey: "nav.blog" },
         { href: "/faqs", labelKey: "nav.faqs" },
         { href: "/store", labelKey: "nav.store" },
@@ -209,6 +210,7 @@ export const sitemapGroups = [
     titleKey: "sitemap.resources",
     links: [
       { href: "/resources", labelKey: "sitemap.library", detailKey: "sitemap.libraryDetail" },
+      { href: "/safety-quiz", labelKey: "nav.safetyQuiz", detailKey: "sitemap.libraryDetail" },
       { href: "/blog", labelKey: "sitemap.blog", detailKey: "sitemap.blogDetail" },
       { href: "/store", labelKey: "sitemap.store", detailKey: "sitemap.storeDetail" },
       { href: "/partners", labelKey: "sitemap.partners", detailKey: "sitemap.partnersDetail" },

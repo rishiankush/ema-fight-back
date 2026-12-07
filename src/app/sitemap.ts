@@ -10,6 +10,7 @@ const routes = [
   "/training-centres",
   "/programs",
   "/resources",
+  "/safety-quiz",
   "/blog",
   "/store",
   "/partners",

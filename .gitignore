@@ -37,6 +37,7 @@ yarn-error.log*
 # local form submissions
 /data/enquiries.json
 /data/welcome-leads.json
+/data/safety-quiz-leads.json
 
 # vercel
 .vercel

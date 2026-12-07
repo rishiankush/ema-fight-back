@@ -25,6 +25,18 @@ export function ResourcesView() {
         image="/assets/programs/info-card.png"
       />
 
+      <Section
+        title="Street Safety Quiz"
+        intro="A 10-question awareness program for girls and women — answer, check the sheet, and share your details if you’d like a workshop."
+      >
+        <Link
+          href="/safety-quiz"
+          className="inline-flex text-sm font-semibold uppercase tracking-[0.14em] text-red underline underline-offset-4"
+        >
+          Take the street safety quiz
+        </Link>
+      </Section>
+
       <Section title={resources.articlesTitle} intro={resources.articlesIntro}>
         <div className="grid gap-4 md:grid-cols-2">
           {resources.articles.map((item, index) => {

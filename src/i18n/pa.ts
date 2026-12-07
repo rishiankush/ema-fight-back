@@ -24,6 +24,7 @@ export const pa: typeof en = {
     instructor: "ਪ੍ਰਸ਼ਿਕਸ਼ਕ ਸਿਖਲਾਈ",
     family: "ਪਰਿਵਾਰਕ ਪ੍ਰੋਗਰਾਮ",
     library: "ਸੁਰੱਖਿਆ ਲਾਇਬ੍ਰੇਰੀ",
+    safetyQuiz: "Street Safety Quiz",
     blog: "ਬਲੌਗ",
     faqs: "ਸਵਾਲ-ਜਵਾਬ",
     store: "ਸਟੋਰ",
@@ -316,7 +317,7 @@ export const pa: typeof en = {
     confirmDetails: "Current activity details and timings will be shared after confirmation.",
     enquireNow: "Enquire Now",
     whatsapp: "WhatsApp",
-    callUs: "Call 9216-444-949",
+    callUs: "Call 7888-721-512",
     viewMap: "Open map",
     formTitle: "Class enquiry",
     formIntro:

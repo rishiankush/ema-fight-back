@@ -24,6 +24,7 @@ export const te: typeof en = {
     instructor: "శిక్షక శిక్షణ",
     family: "కుటుంబ ప్రోగ్రామ్",
     library: "భద్రతా గ్రంథాలయం",
+    safetyQuiz: "Street Safety Quiz",
     blog: "బ్లాగ్",
     faqs: "ప్రశ్నోత్తరాలు",
     store: "స్టోర్",
@@ -314,7 +315,7 @@ export const te: typeof en = {
     confirmDetails: "Current activity details and timings will be shared after confirmation.",
     enquireNow: "Enquire Now",
     whatsapp: "WhatsApp",
-    callUs: "Call 9216-444-949",
+    callUs: "Call 7888-721-512",
     viewMap: "Open map",
     formTitle: "Class enquiry",
     formIntro:

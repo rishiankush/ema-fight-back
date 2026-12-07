@@ -24,6 +24,7 @@ export const gu: typeof en = {
     instructor: "પ્રશિક્ષક તાલીમ",
     family: "પારિવારિક પ્રોગ્રામ",
     library: "સુરક્ષા પુસ્તકાલય",
+    safetyQuiz: "Street Safety Quiz",
     blog: "બ્લોગ",
     faqs: "પ્રશ્નોત્તર",
     store: "સ્ટોર",
@@ -316,7 +317,7 @@ export const gu: typeof en = {
     confirmDetails: "Current activity details and timings will be shared after confirmation.",
     enquireNow: "Enquire Now",
     whatsapp: "WhatsApp",
-    callUs: "Call 9216-444-949",
+    callUs: "Call 7888-721-512",
     viewMap: "Open map",
     formTitle: "Class enquiry",
     formIntro:

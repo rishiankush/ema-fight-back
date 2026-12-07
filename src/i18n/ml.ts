@@ -24,6 +24,7 @@ export const ml: typeof en = {
     instructor: "പരിശീലക പരിശീലനം",
     family: "കുടുംബ പരിപാടി",
     library: "സുരക്ഷാ ലൈബ്രറി",
+    safetyQuiz: "Street Safety Quiz",
     blog: "ബ്ലോഗ്",
     faqs: "ചോദ്യോത്തരങ്ങൾ",
     store: "സ്റ്റോർ",
@@ -317,7 +318,7 @@ export const ml: typeof en = {
     confirmDetails: "Current activity details and timings will be shared after confirmation.",
     enquireNow: "Enquire Now",
     whatsapp: "WhatsApp",
-    callUs: "Call 9216-444-949",
+    callUs: "Call 7888-721-512",
     viewMap: "Open map",
     formTitle: "Class enquiry",
     formIntro:

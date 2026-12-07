@@ -24,6 +24,7 @@ export const ta: typeof en = {
     instructor: "பயிற்றுநர் பயிற்சி",
     family: "குடும்பத் திட்டம்",
     library: "பாதுகாப்பு நூலகம்",
+    safetyQuiz: "Street Safety Quiz",
     blog: "வலைப்பதிவு",
     faqs: "கேள்வி-பதில்கள்",
     store: "கடை",
@@ -317,7 +318,7 @@ export const ta: typeof en = {
     confirmDetails: "Current activity details and timings will be shared after confirmation.",
     enquireNow: "Enquire Now",
     whatsapp: "WhatsApp",
-    callUs: "Call 9216-444-949",
+    callUs: "Call 7888-721-512",
     viewMap: "Open map",
     formTitle: "Class enquiry",
     formIntro:

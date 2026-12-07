@@ -88,7 +88,7 @@ export const aboutPage = {
       "Black Belt 6th Dan (World Taekwondo Headquarters, Kukkiwon, South Korea)",
     ],
     role: "National Instructor & Referee (Taekwondo Headquarters of India)",
-    phones: ["9216-444-949", "7888-721-512"],
+    phones: ["7888-721-512"],
     email: "bs.handa@gmail.com",
     honors: [
       "Outstanding Young Person Awardee, 89",

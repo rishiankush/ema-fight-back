@@ -448,7 +448,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Want to join the mission? Contact me at 9216444949 to attend our next session."
+        "text": "Want to join the mission? Contact me at 7888721512 to attend our next session."
       },
       {
         "type": "p",
@@ -884,11 +884,11 @@ export const blogPosts: BlogPost[] = [
     "slug": "our-online-martial-arts-classes-still-on",
     "title": "Our Online Martial Arts Classes still on",
     "date": "2021-11-21",
-    "excerpt": "Yes we are stil looking forward to enroll more students for our online martial arts classes. The online classes are still running and students are enjoying its benefits. Just message us “Online” to enroll with us at 9216444949.",
+    "excerpt": "Yes we are stil looking forward to enroll more students for our online martial arts classes. The online classes are still running and students are enjoying its benefits. Just message us “Online” to enroll with us at 7888721512.",
     "blocks": [
       {
         "type": "p",
-        "text": "Yes we are stil looking forward to enroll more students for our online martial arts classes. The online classes are still running and students are enjoying its benefits. Just message us “Online” to enroll with us at 9216444949."
+        "text": "Yes we are stil looking forward to enroll more students for our online martial arts classes. The online classes are still running and students are enjoying its benefits. Just message us “Online” to enroll with us at 7888721512."
       }
     ]
   },
@@ -912,11 +912,11 @@ export const blogPosts: BlogPost[] = [
     "slug": "fighting-sparring-week-11th-nov-to-22-nov-2019",
     "title": "Fighting (Sparring) Week At EMA Sec 15, CHD",
     "date": "2019-11-12",
-    "excerpt": "Join us for the feel of Kicks and learn the latest techniques used for sparring (fighting) in Taekwondo. Master B S Handa (International Asian Player) with 47 years of experience will train you along with his team and help you learn the basic to advance levels. Call now at 9216444949, 7888721512 for joining.",
+    "excerpt": "Join us for the feel of Kicks and learn the latest techniques used for sparring (fighting) in Taekwondo. Master B S Handa (International Asian Player) with 47 years of experience will train you along with his team and help you learn the basic to advance levels. Call now at 7888721512 for joining.",
     "blocks": [
       {
         "type": "p",
-        "text": "Join us for the feel of Kicks and learn the latest techniques used for sparring (fighting) in Taekwondo. Master B S Handa (International Asian Player) with 47 years of experience will train you along with his team and help you learn the basic to advance levels. Call now at 9216444949, 7888721512 for joining."
+        "text": "Join us for the feel of Kicks and learn the latest techniques used for sparring (fighting) in Taekwondo. Master B S Handa (International Asian Player) with 47 years of experience will train you along with his team and help you learn the basic to advance levels. Call now at 7888721512 for joining."
       }
     ]
   },

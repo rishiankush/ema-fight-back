@@ -64,7 +64,7 @@ export function visitorGuideEmail(name: string, lookingFor: LookingFor) {
     "If you’d like to learn more, you can:",
     "- Visit https://www.emafitness.com to see our programs",
     "- Reply to this email with any question",
-    "- WhatsApp us on 9216-444-949",
+    "- WhatsApp us on 7888-721-512",
     book ? `\n${book}` : "",
     "",
     "Stay safe,",
@@ -98,7 +98,7 @@ export function visitorGuideEmail(name: string, lookingFor: LookingFor) {
         <ul style="margin:0 0 16px;padding-left:20px;color:#333;font-size:15px;line-height:1.7">
           <li>Visit <a href="https://www.emafitness.com" style="color:#e0262a">www.emafitness.com</a> to see our programs</li>
           <li>Reply to this email with any question</li>
-          <li>WhatsApp us on 9216-444-949</li>
+          <li>WhatsApp us on 7888-721-512</li>
         </ul>
         ${bookHtml}
         <p style="margin:24px 0 0;color:#333;font-size:15px;line-height:1.7">Stay safe,<br />Grandmaster B.S. Handa<br />EMA Fight Back, Chandigarh</p>

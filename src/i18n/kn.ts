@@ -24,6 +24,7 @@ export const kn: typeof en = {
     instructor: "ತರಬೇತುದಾರ ತರಬೇತಿ",
     family: "ಕುಟುಂಬ ಕಾರ್ಯಕ್ರಮ",
     library: "ಸುರಕ್ಷತಾ ಗ್ರಂಥಾಲಯ",
+    safetyQuiz: "Street Safety Quiz",
     blog: "ಬ್ಲಾಗ್",
     faqs: "ಪ್ರಶ್ನೋತ್ತರ",
     store: "ಅಂಗಡಿ",
@@ -316,7 +317,7 @@ export const kn: typeof en = {
     confirmDetails: "Current activity details and timings will be shared after confirmation.",
     enquireNow: "Enquire Now",
     whatsapp: "WhatsApp",
-    callUs: "Call 9216-444-949",
+    callUs: "Call 7888-721-512",
     viewMap: "Open map",
     formTitle: "Class enquiry",
     formIntro:

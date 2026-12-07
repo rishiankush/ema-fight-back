@@ -228,6 +228,14 @@ export const seoPages = {
     image: "/assets/hero/family-safety.png",
     imageAlt: "Book an EMA Fight Back workshop",
   },
+  safetyQuiz: {
+    path: "/safety-quiz",
+    title: "Street Safety Awareness Quiz for Girls & Women",
+    description:
+      "Take EMA Fight Back’s 10-question street safety awareness quiz for girls and women. Check your answers and enquire about a women’s safety workshop in Chandigarh.",
+    image: "/assets/programs/action.jpg",
+    imageAlt: "Women’s street safety awareness with EMA Fight Back",
+  },
   privacy: {
     path: "/privacy",
     title: "Privacy Policy",
@@ -275,8 +283,8 @@ export const relatedPrograms: Record<string, { href: string; label: string }[]> 
     { href: "/programs/schools", label: "School workshops" },
   ],
   women: [
+    { href: "/safety-quiz", label: "Street safety quiz" },
     { href: "/book", label: "Book a workshop" },
-    { href: "/programs/schools", label: "School & campus workshops" },
     { href: "/testimonials", label: "Testimonials" },
   ],
   schools: [

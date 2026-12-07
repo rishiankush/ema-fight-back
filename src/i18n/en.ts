@@ -22,6 +22,7 @@ export const en = {
     instructor: "Instructor Training",
     family: "Family Program",
     library: "Safety Library",
+    safetyQuiz: "Street Safety Quiz",
     blog: "Blog",
     faqs: "FAQs",
     store: "Store",
@@ -317,7 +318,7 @@ export const en = {
     confirmDetails: "Current activity details and timings will be shared after confirmation.",
     enquireNow: "Enquire Now",
     whatsapp: "WhatsApp",
-    callUs: "Call 9216-444-949",
+    callUs: "Call 7888-721-512",
     viewMap: "Open map",
     formTitle: "Class enquiry",
     formIntro:

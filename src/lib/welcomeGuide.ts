@@ -89,7 +89,7 @@ function teamLeadEmail(entry: WelcomeLead, welcomeText: string, followUpText: st
   });
   const whatsappNote = entry.whatsappStatus.startsWith("sent")
     ? "Automated WhatsApp was sent."
-    : "Automated WhatsApp was not sent. Please send the message below from 9216-444-949 within a minute.";
+    : "Automated WhatsApp was not sent. Please send the message below from 7888-721-512 within a minute.";
 
   return enquiryEmailHtml({
     title: "Welcome popup — Safety Guide lead",
@@ -244,7 +244,7 @@ export async function sendDueGuideFollowUps() {
       subject: `Safety Guide follow-up due — ${lead.name}`,
       html: enquiryEmailHtml({
         title: "Safety Guide follow-up due",
-        intro: "This visitor received the guide two days ago. Send the WhatsApp below from 9216-444-949.",
+        intro: "This visitor received the guide two days ago. Send the WhatsApp below from 7888-721-512.",
         rows: [
           fieldRow("Name", lead.name),
           fieldRow("Phone / WhatsApp", `+91 ${lead.phone}`),
