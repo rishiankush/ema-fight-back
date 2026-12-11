@@ -10,6 +10,7 @@ import {
 } from "@/content/welcomeGuide";
 import { sendHtmlEmail, teamRecipients } from "@/lib/mail";
 import { sendWhatsAppText } from "@/lib/whatsapp";
+import { site } from "@/content/site";
 import { enquiryEmailHtml, escapeHtml, fieldRow } from "@/emails/layout";
 
 export type WelcomeQuizInput = {
@@ -89,7 +90,8 @@ function teamLeadEmail(entry: WelcomeLead, welcomeText: string, followUpText: st
   });
   const whatsappNote = entry.whatsappStatus.startsWith("sent")
     ? "Automated WhatsApp was sent."
-    : "Automated WhatsApp was not sent. Please send the message below from 7888-721-512 within a minute.";
+    : "Automated WhatsApp was not sent. Tap the button below or send the message from 7888-721-512 within a minute.";
+  const sendNowHref = `https://wa.me/91${entry.phone}?text=${encodeURIComponent(welcomeText)}`;
 
   return enquiryEmailHtml({
     title: "Welcome popup — Safety Guide lead",
@@ -106,6 +108,7 @@ function teamLeadEmail(entry: WelcomeLead, welcomeText: string, followUpText: st
       fieldRow("WhatsApp status", entry.whatsappStatus),
       fieldRow("Submitted", entry.submittedAt),
       `<tr><td colspan="2" style="padding:18px 0 8px;color:#111;font-size:14px;font-weight:700">${escapeHtml(whatsappNote)}</td></tr>`,
+      `<tr><td colspan="2" style="padding:0 0 12px"><a href="${escapeHtml(sendNowHref)}" style="display:inline-block;padding:10px 16px;background:#16a34a;color:#fff;text-decoration:none;font-weight:700;font-size:14px;border-radius:4px">Send Guide on WhatsApp to ${escapeHtml(entry.name)}</a></td></tr>`,
       `<tr><td colspan="2" style="padding:8px 0;border:1px solid #eee;background:#fafafa"><pre style="margin:0;padding:12px;white-space:pre-wrap;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.6">${escapeHtml(welcomeText)}</pre></td></tr>`,
       `<tr><td colspan="2" style="padding:18px 0 8px;color:#111;font-size:14px;font-weight:700">Follow-up WhatsApp on ${escapeHtml(followDate)}</td></tr>`,
       `<tr><td colspan="2" style="padding:8px 0;border:1px solid #eee;background:#fafafa"><pre style="margin:0;padding:12px;white-space:pre-wrap;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.6">${escapeHtml(followUpText)}</pre></td></tr>`,
@@ -215,6 +218,11 @@ export async function submitWelcomeGuide(input: WelcomeGuideInput): Promise<Welc
     html: teamLeadEmail(entry, welcomeText, followUpText),
     replyTo: email,
   });
+
+  await sendWhatsAppText(
+    site.whatsapp,
+    `New Safety Guide lead:\nName: ${name}\nPhone: +91 ${phone}\nEmail: ${email}\nLooking for: ${lookingFor}`,
+  );
 
   if (!team.ok && visitorEmailStatus !== "sent" && whatsappStatus !== "sent") {
     return { ok: false, error: "Could not send your guide. Please call or WhatsApp us." };
