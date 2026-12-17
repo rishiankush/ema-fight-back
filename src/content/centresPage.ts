@@ -24,9 +24,10 @@ export const centres: Centre[] = [
     id: "strawberry",
     name: "Strawberry Field High School",
     location: "Sector 26, Chandigarh",
-    mapUrl: "https://maps.app.goo.gl/gdMXKkmtsi2Vewc58",
-    image: "/assets/centres/strawberry.jpg",
-    imageAlt: "Strawberry Fields High School building, Sector 26, Chandigarh",
+    mapUrl:
+      "https://www.google.com/maps/search/?api=1&query=Extreme%20Martial%20Arts%20-%20Call%20Now%2C%20Strawberry%20Field%20High%20School%2C%20Sector%2026%2C%20Chandigarh",
+    image: "/assets/centres/strawberry-class.jpg",
+    imageAlt: "Martial arts class at Extreme Martial Arts, Strawberry Field High School, Sector 26, Chandigarh",
     schedule: ["Monday, Wednesday and Friday", "4–5 PM", "5–6 PM"],
     description: [
       "Kids/Children (5 to 12 years) fitness, self-defence, taekwondo, and martial arts classes in Chandigarh.",

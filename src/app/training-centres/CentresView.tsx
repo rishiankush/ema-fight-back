@@ -75,14 +75,13 @@ export function CentresView() {
               id={centre.id}
               className="overflow-hidden border border-line bg-white"
             >
-              <div className="relative aspect-[3/2] w-full bg-[#1a1d24] sm:aspect-[16/10]">
+              <div className="relative aspect-[16/10] w-full bg-[#1a1d24]">
                 <Image
                   src={centre.image}
                   alt={centre.imageAlt}
                   fill
                   className="object-contain object-center"
                   sizes="(max-width: 768px) 100vw, 960px"
-                  priority={centre.id === "strawberry"}
                 />
               </div>
               <div className="p-6 sm:p-8">
