@@ -370,9 +370,9 @@ export const centreFields: Field[] = [
     required: true,
     options: [
       { value: "Strawberry Field High School, Sector 26, Chandigarh", labelKey: "centres.centreStrawberry" },
-      { value: "Legacy Martial Arts, Sector 86, Mohali", labelKey: "centres.centre86" },
+      { value: "Legacy Martial Arts World, Sector 86, Mohali", labelKey: "centres.centre86" },
       {
-        value: "Legacy Tiny Warriors Playway & Activity Club, Sector 72, Mohali",
+        value: "Legacy Tiny Warriors Playway & Activity Club, Sector 72, Mohali (Club 72 Gym)",
         labelKey: "centres.centre72",
       },
     ],

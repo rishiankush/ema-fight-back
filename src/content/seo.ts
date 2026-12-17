@@ -59,7 +59,7 @@ export const seoPages = {
     path: "/training-centres",
     title: "Taekwondo, Karate & Martial Arts Classes in Chandigarh",
     description:
-      "Taekwondo classes, karate classes, and martial arts classes in Chandigarh and Mohali at Strawberry Field (Sector 26), Legacy Martial Arts (Sector 86), and Tiny Warriors (Sector 72). Enquire for the current batch.",
+      "Taekwondo classes, karate classes, and martial arts classes in Chandigarh and Mohali at Strawberry Field (Sector 26), Legacy Martial Arts World (Sector 86), and Tiny Warriors (Sector 72). Enquire for the current batch.",
     image: "/assets/centres/hero-class.jpg",
     imageAlt: "Children in a martial arts class",
     keywords: [...localClassKeywords, "self defence classes near me"],

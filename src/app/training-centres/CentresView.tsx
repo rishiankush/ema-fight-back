@@ -17,9 +17,6 @@ function centreWhatsapp(name: string, location: string) {
   return `${whatsappHref}?text=${encodeURIComponent(text)}`;
 }
 
-function mapHref(query: string) {
-  return `https://maps.google.com/?q=${encodeURIComponent(query)}`;
-}
 
 function CentreEnquiryForm() {
   const { t } = useT();
@@ -124,7 +121,7 @@ export function CentresView() {
                     <T k="centres.whatsapp" />
                   </Button>
                   <a
-                    href={mapHref(centre.mapQuery)}
+                    href={centre.mapUrl}
                     className="inline-flex items-center justify-center px-2 py-3 text-sm font-semibold text-red hover:underline"
                     target="_blank"
                     rel="noreferrer"
