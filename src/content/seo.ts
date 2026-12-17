@@ -26,7 +26,7 @@ const localClassKeywords = [
 export const seoPages = {
   home: {
     path: "/",
-    title: `${site.name} | Taekwondo, Karate & Martial Arts Classes in Chandigarh`,
+    title: `${site.name} | Self-Defence, Taekwondo, Karate & Martial Arts Classes in Chandigarh`,
     description: site.description,
     image: "/assets/hero/family-safety.png",
     imageAlt: "Family safety training with EMA Fight Back",
@@ -57,9 +57,9 @@ export const seoPages = {
   },
   centres: {
     path: "/training-centres",
-    title: "Taekwondo, Karate & Martial Arts Classes in Chandigarh",
+    title: "Self-Defence, Taekwondo, Karate & Martial Arts Classes in Chandigarh",
     description:
-      "Taekwondo classes, karate classes, and martial arts classes in Chandigarh and Mohali at Strawberry Field (Sector 26), Legacy Martial Arts World (Sector 86), and Tiny Warriors (Sector 72). Enquire for the current batch.",
+      "Self-defence, taekwondo, karate, and martial arts classes in Chandigarh and Mohali at Strawberry Field (Sector 26), Legacy Martial Arts World (Sector 86), and Tiny Warriors (Sector 72). Enquire for the current batch.",
     image: "/assets/centres/hero-class.jpg",
     imageAlt: "Children in a martial arts class",
     keywords: [...localClassKeywords, "self defence classes near me"],

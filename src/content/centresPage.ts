@@ -16,7 +16,7 @@ export type Centre = {
 export const centresPage = {
   title: "Training Centres & Classes",
   description:
-    "Taekwondo classes, karate classes, and martial arts classes in Chandigarh and Mohali at confirmed venues. Enquire for the current batch at your preferred centre.",
+    "Self-defence, taekwondo, karate, and martial arts classes in Chandigarh and Mohali at confirmed venues. Enquire for the current batch at your preferred centre.",
 } as const;
 
 export const centres: Centre[] = [
@@ -42,7 +42,7 @@ export const centres: Centre[] = [
     imageAlt: "Kids taekwondo class on grey mats at Legacy Martial Arts World, Sector 86, Mohali",
     schedulePending: true,
     description: [
-      "Taekwondo, karate, and martial arts classes at Legacy Martial Arts World, Sector 86, Mohali — a martial arts school serving Chandigarh and Mohali families.",
+      "Self-defence, taekwondo, karate, and martial arts classes at Legacy Martial Arts World, Sector 86, Mohali — a martial arts school serving Chandigarh and Mohali families.",
       "Current class timings will be shared after confirmation.",
     ],
   },
@@ -56,7 +56,7 @@ export const centres: Centre[] = [
     schedulePending: true,
     detailsPending: true,
     description: [
-      "EMA taekwondo and martial arts classes near Chandigarh at Legacy Tiny Warriors Playway & Activity Club, Sector 72, Mohali (Club 72 Gym).",
+      "EMA self-defence, taekwondo, and martial arts classes near Chandigarh at Legacy Tiny Warriors Playway & Activity Club, Sector 72, Mohali (Club 72 Gym).",
       "Current activity details and timings will be shared after confirmation.",
     ],
   },

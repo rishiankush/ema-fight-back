@@ -306,10 +306,10 @@ export const bn: typeof en = {
     eyebrow: "Classes",
     title: "Training Centres & Classes",
     description:
-      "Taekwondo classes, karate classes, and martial arts classes in Chandigarh and Mohali at confirmed venues. Enquire for the current batch at your preferred centre.",
+      "Self-defence, taekwondo, karate, and martial arts classes in Chandigarh and Mohali at confirmed venues. Enquire for the current batch at your preferred centre.",
     locationsTitle: "Our centres",
     intro:
-      "Children, teens, and families train here for taekwondo classes near me, karate classes in Chandigarh, and martial arts school training in Chandigarh and Mohali. Ages start from 5 — call or WhatsApp to confirm the right centre and batch.",
+      "Children, teens, and families train here for self-defence classes, taekwondo classes near me, karate classes in Chandigarh, and martial arts school training in Chandigarh and Mohali. Ages start from 5 — call or WhatsApp to confirm the right centre and batch.",
     locationLabel: "Location",
     scheduleLabel: "Batch times",
     confirmSchedule: "Current timings will be shared after confirmation.",

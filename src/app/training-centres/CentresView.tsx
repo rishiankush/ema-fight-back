@@ -73,19 +73,16 @@ export function CentresView() {
             <article
               key={centre.id}
               id={centre.id}
-              className="overflow-hidden border border-line bg-white md:grid md:grid-cols-[minmax(0,280px)_1fr]"
+              className="overflow-hidden border border-line bg-white"
             >
-              <div className="relative aspect-[4/3] bg-[#f3f3f3] md:aspect-[3/4] md:min-h-[280px]">
+              <div className="relative aspect-[3/2] w-full bg-[#1a1d24] sm:aspect-[16/10]">
                 <Image
                   src={centre.image}
                   alt={centre.imageAlt}
                   fill
-                  className={
-                    centre.id === "strawberry"
-                      ? "object-cover object-[center_20%]"
-                      : "object-cover object-center"
-                  }
-                  sizes="(max-width: 768px) 100vw, 280px"
+                  className="object-contain object-center"
+                  sizes="(max-width: 768px) 100vw, 960px"
+                  priority={centre.id === "strawberry"}
                 />
               </div>
               <div className="p-6 sm:p-8">
